@@ -1,9 +1,2 @@
-4
-nyggyn
-4
-abba 
-2
-aa
-2
-bacab
 1
+2 7 9 4 4
